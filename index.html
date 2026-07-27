@@ -247,6 +247,20 @@
                 </div>
             </div>
 
+            <div class="input-group">
+    <label for="durasi">Durasi (Jam)</label>
+    <div class="input-wrapper">
+        <i class="fa-regular fa-clock"></i>
+        <select id="durasi" name="durasi" class="form-control" required>
+            <option value="" disabled selected>Pilih Durasi...</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </select>
+    </div>
+</div>
+
             <button type="submit" class="btn-submit" id="btnSubmit">
                 <span id="btnText">Kirim Data</span>
                 <span id="btnLoader" class="loader" style="display: none;"></span>
@@ -307,7 +321,8 @@
                 tanggal: document.getElementById('tanggal').value,
                 guruPiket: document.getElementById('guruPiket').value,
                 guruGanti: document.getElementById('guruGanti').value,
-                catatan: document.getElementById('catatan').value
+                catatan: document.getElementById('catatan').value,
+                durasi: document.getElementById('durasi').value // <--- TAMBAHAN UNTUK MENGAMBIL NILAI DURASI
             };
 
             // Kirim ke Google Apps Script
